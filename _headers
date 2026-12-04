@@ -1,0 +1,8 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+/unsubscribe.html
+  Referrer-Policy: no-referrer
+/privacy.html
+  Referrer-Policy: no-referrer
