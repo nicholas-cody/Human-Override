@@ -1,3 +1,0 @@
-const json=data=>new Response(JSON.stringify(data),{headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store'}});
-const safe=u=>{try{const x=new URL(String(u||''));return x.protocol==='https:'&&!x.username&&!x.password&&String(u).length<=2000?x.href:''}catch{return ''}};
-export async function onRequestGet({env}){return json({fallbackUrl:safe(env.SUPPORT_URL),links:{'10':safe(env.SUPPORT_URL_10),'25':safe(env.SUPPORT_URL_25),'50':safe(env.SUPPORT_URL_50),'100':safe(env.SUPPORT_URL_100),'other':safe(env.SUPPORT_URL_OTHER)},monthlyLinks:{'5':safe(env.SUPPORT_MONTHLY_URL_5),'10':safe(env.SUPPORT_MONTHLY_URL_10),'25':safe(env.SUPPORT_MONTHLY_URL_25),'50':safe(env.SUPPORT_MONTHLY_URL_50),'100':safe(env.SUPPORT_MONTHLY_URL_100)}})}
